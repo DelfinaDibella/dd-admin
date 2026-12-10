@@ -1,0 +1,17 @@
+<!doctype html><html lang="es-AR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vista previa</title><link rel="stylesheet" href="style.css"><style>.wrap{max-width:710px}.row{grid-template-columns:1fr auto}.info small{color:#544e49}#cover{width:100%;height:210px;object-fit:cover;border-radius:20px}h1{margin:26px 0 10px}p{line-height:1.65}.price{font-size:15px}</style><body><header><div class="wrap flex">Vista previa<a id="back">Volver al panel</a></div></header><main class="wrap"><h1></h1><img id="cover" alt=""><p id="note"></p><p id="status"></p><div id="rows"></div><footer>Vista previa del borrador.</footer></main><script type="module">import {live,brands,brand,shop,keyDD,getDD,paramsDD,previewDD,priceDD,post} from '/base.js'
+
+const d=getDD(),el=id=>document.getElementById(id)
+document.body.className=shop==='cheepa'?'yellow':'blue'
+el('back').href='negocio.html?shop='+shop
+document.querySelector('h1').textContent=brand.name
+if(brand.cover)el('cover').src='carta/'+brand.cover;else el('cover').hidden=true
+el('note').textContent=shop==='cheepa'?'Un sabor por paquete. Retiro o punto de encuentro a coordinar. Consultá qué variedades están disponibles sin TACC.':brand.type
+el('status').textContent=d.open?['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'].filter((_,i)=>d.days[i]).join(' · ')+' de '+d.from+' a '+d.to:'Pedidos en pausa'
+for(const x of d.list.filter(x=>x.active)){
+ const r=document.createElement('div');r.className='row';r.innerHTML='<div class="info"><img alt=""><div><b></b><small></small><small></small></div></div><span class="price"></span>'
+ r.querySelector('img').src=x.image.startsWith('data:image/')?x.image:'carta/'+x.image
+ r.querySelector('b').textContent=x.group;r.querySelector('small').textContent=x.name;r.querySelector('small:last-child').textContent=x.desc+(x.lead?' · Pedí con '+x.lead+' h de anticipación.':'');r.lastChild.textContent=priceDD(x.price);el('rows').append(r)
+}
+if(!el('rows').children.length)el('rows').textContent='Sin productos disponibles.'
+onstorage=e=>{if(e.key===keyDD)location.reload()}
+</script></body></html>

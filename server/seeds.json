@@ -1,0 +1,298 @@
+[
+  {
+    "id": "tokyo",
+    "name": "TokyoRolls",
+    "type": "Sushi por encargo",
+    "icon": "sushi-icon.png",
+    "cover": "Merken.webp",
+    "catalog": {
+      "list": [
+        {
+          "id": "0-0",
+          "group": "Tabla Eco",
+          "name": "16 piezas",
+          "price": 15900,
+          "desc": "1 roll de camarón + 1 de kanikama",
+          "image": "California.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "0-1",
+          "group": "Tabla Eco",
+          "name": "24 piezas",
+          "price": 21500,
+          "desc": "2 rolls de camarón + 1 de kanikama",
+          "image": "California.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "0-2",
+          "group": "Tabla Eco",
+          "name": "32 piezas",
+          "price": 29500,
+          "desc": "1 roll de salmón + 2 de camarón + 1 de kanikama",
+          "image": "California.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "1-0",
+          "group": "Tabla Deluxe",
+          "name": "16 piezas",
+          "price": 19000,
+          "desc": "1 roll de salmón + 1 de camarón",
+          "image": "NY.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "1-1",
+          "group": "Tabla Deluxe",
+          "name": "24 piezas",
+          "price": 24900,
+          "desc": "2 rolls de salmón + 1 de camarón",
+          "image": "NY.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "1-2",
+          "group": "Tabla Deluxe",
+          "name": "32 piezas",
+          "price": 34000,
+          "desc": "2 rolls de salmón + 2 a elección. Coordinamos los sabores por mensaje.",
+          "image": "NY.webp",
+          "active": true,
+          "lead": 12
+        },
+        {
+          "id": "2-0",
+          "group": "Panchusi",
+          "name": "Salmón",
+          "price": 12000,
+          "desc": "Aprox. 20 cm, con queso crema y palta.",
+          "image": "Panchusi.webp",
+          "active": true,
+          "lead": 0
+        },
+        {
+          "id": "2-1",
+          "group": "Panchusi",
+          "name": "Langostino",
+          "price": 10200,
+          "desc": "Aprox. 20 cm, con queso crema y palta.",
+          "image": "Panchusi.webp",
+          "active": true,
+          "lead": 0
+        },
+        {
+          "id": "2-2",
+          "group": "Panchusi",
+          "name": "Kanikama",
+          "price": 10100,
+          "desc": "Aprox. 20 cm, con queso crema y palta.",
+          "image": "Panchusi.webp",
+          "active": true,
+          "lead": 0
+        }
+      ],
+      "open": true,
+      "days": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "cheepa",
+    "name": "Cheepa",
+    "type": "Chipá artesanal",
+    "icon": "chipa.png",
+    "cover": "portada.webp",
+    "catalog": {
+      "list": [
+        {
+          "id": "c0",
+          "group": "Tres quesos",
+          "name": "Clásico · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c1",
+          "group": "Tres quesos",
+          "name": "Clásico · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c2",
+          "group": "Tres quesos",
+          "name": "XL · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c3",
+          "group": "Tres quesos",
+          "name": "XL · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c4",
+          "group": "Roquefort",
+          "name": "Clásico · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c5",
+          "group": "Roquefort",
+          "name": "Clásico · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c6",
+          "group": "Roquefort",
+          "name": "XL · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c7",
+          "group": "Roquefort",
+          "name": "XL · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c8",
+          "group": "Salame",
+          "name": "Clásico · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c9",
+          "group": "Salame",
+          "name": "Clásico · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c10",
+          "group": "Salame",
+          "name": "XL · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c11",
+          "group": "Salame",
+          "name": "XL · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c12",
+          "group": "Jamón",
+          "name": "Clásico · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c13",
+          "group": "Jamón",
+          "name": "Clásico · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c14",
+          "group": "Jamón",
+          "name": "XL · 6 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        },
+        {
+          "id": "c15",
+          "group": "Jamón",
+          "name": "XL · 12 unidades",
+          "price": null,
+          "active": true,
+          "desc": "Congelados, listos para hornear.",
+          "lead": 0,
+          "image": "portada.webp"
+        }
+      ],
+      "open": true,
+      "days": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  }
+]
